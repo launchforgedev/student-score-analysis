@@ -9,6 +9,7 @@ Fetch student test-score records from a REST API, calculate summary statistics a
 - `api.py` – a small Flask REST API that serves sample student records at `/api/students`.
 - `analysis.py` – fetches the API response, validates and processes the records, calculates the average/highest/lowest scores, and saves a chart as `student_scores.png`.
 - `requirements.txt` – Python dependencies.
+- `student_scores.svg` – chart preview of the sample records.
 
 ## Technologies
 
@@ -43,7 +44,7 @@ source venv/bin/activate
 python3 analysis.py
 ```
 
-The analysis script saves the chart as `student_scores.png` in the current working directory.
+The analysis script saves a fresh chart as `student_scores.png` in the current working directory. The committed SVG is a preview of the sample data.
 
 ## API endpoint
 
