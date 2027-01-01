@@ -10,4 +10,3 @@ The challenging aspects include coordinating communication and session state, im
 
 **Technologies and concepts:** Python, HTTP communication, SQLite, session management, authentication, access control and repository path validation.
 
-> Before submitting, revise this explanation to accurately describe the parts personally implemented and be prepared to discuss the relevant code and design decisions.
