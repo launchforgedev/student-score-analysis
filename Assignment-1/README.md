@@ -1,6 +1,6 @@
 # Assignment 1 – Python and Database Tasks
 
-This assignment contains the practical exercises and code references.
+
 
 ## Q1 – Fetch books from a REST API and store them in SQLite
 
